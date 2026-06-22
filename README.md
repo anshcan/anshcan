@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋 I'm Ansh
 
-<!--
-**anshcan/anshcan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+💻 Python | SQL | Web Development  
+🚀 Currently building SplitMate and other real-world projects
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- Python
+- JavaScript
+- HTML & CSS
+- MySQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Focus
+- Backend Development
+- Data Structures & Algorithms
+- Open Source
